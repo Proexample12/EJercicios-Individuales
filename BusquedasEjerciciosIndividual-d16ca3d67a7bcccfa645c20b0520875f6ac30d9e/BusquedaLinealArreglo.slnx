@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="Busqueda de Maximo y minimo/Busqueda de Maximo y minimo.csproj" Id="784085dc-8857-49f8-967f-d66e6b9fa4a7" />
+  <Project Path="Busqueda en Matriz 2D/Busqueda en Matriz 2D.csproj" Id="39473f53-bbd3-4360-b21e-3fee086618ac" />
+  <Project Path="BusquedaBinariaEnUnaListaOrdenada/BusquedaBinariaEnUnaListaOrdenada.csproj" Id="eb05648f-1cd6-46e0-87a6-78e7fee28221" />
+  <Project Path="BusquedaDeTextoDentroDeUnaCadena/BusquedaDeTextoDentroDeUnaCadena.csproj" Id="52f06668-173d-4266-b630-6d6db463c513" />
+  <Project Path="BusquedaLinealArreglo/BusquedaLinealArreglo.csproj" Id="c713b91f-cc0d-4a8a-bc6b-b2efc247a4f3" />
+  <Project Path="Búsqueda de objetos en una colección/Búsqueda de objetos en una colección.csproj" Id="ad244e74-aab9-4757-8854-912076b74bf9" />
+</Solution>
